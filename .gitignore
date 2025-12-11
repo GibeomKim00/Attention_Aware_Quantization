@@ -1,0 +1,9 @@
+script/
+results/
+imgs/
+checkpoints/
+.vscode/
+gpt2-medium/
+ppl/
+
+model_structure.md
